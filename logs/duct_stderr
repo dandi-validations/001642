@@ -1,0 +1,120 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 04:59:51,792 [    INFO] Validating 87 files
+2026-12-13 05:00:00,820 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:00:00,823 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:00:01,028 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:00:01,331 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:00:01,764 [    INFO] [1/87] sub-092/sub-092_ses-LE092-06_ecephys.nwb: 3 issues
+2026-12-13 05:00:01,764 [    INFO] [2/87] sub-092/sub-092_ses-LE092-11_ecephys.nwb: 4 issues
+2026-12-13 05:00:01,821 [    INFO] [3/87] sub-092/sub-092_ses-LE092-04_ecephys.nwb: 3 issues
+2026-12-13 05:00:02,235 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:00:02,282 [    INFO] [4/87] sub-092/sub-092_ses-LE092-05_ecephys.nwb: 3 issues
+2026-12-13 05:00:02,525 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:00:02,684 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:00:02,702 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 05:00:02,996 [    INFO] [5/87] sub-092/sub-092_ses-LE092-02_ecephys.nwb: 3 issues
+2026-12-13 05:00:03,362 [    INFO] [6/87] sub-092/sub-092_ses-LE092-03_ecephys.nwb: 3 issues
+2026-12-13 05:00:03,597 [    INFO] [7/87] sub-092/sub-092_ses-LE092-08_ecephys.nwb: 3 issues
+2026-12-13 05:00:03,726 [    INFO] [8/87] sub-092/sub-092_ses-LE092-12_ecephys.nwb: 4 issues
+2026-12-13 05:00:04,212 [    INFO] [9/87] sub-092/sub-092_ses-LE092-09_ecephys.nwb: 3 issues
+2026-12-13 05:00:04,352 [    INFO] [10/87] sub-092/sub-092_ses-LE092-01_ecephys.nwb: 3 issues
+2026-12-13 05:00:04,738 [    INFO] [11/87] sub-092/sub-092_ses-LE092-10_ecephys.nwb: 3 issues
+2026-12-13 05:00:04,912 [    INFO] [12/87] sub-092/sub-092_ses-LE092-13_ecephys.nwb: 4 issues
+2026-12-13 05:00:05,645 [    INFO] [13/87] sub-092/sub-092_ses-LE092-07_ecephys.nwb: 3 issues
+2026-12-13 05:00:05,930 [    INFO] [14/87] sub-115/sub-115_ses-LE115-10_ecephys.nwb: 2 issues
+2026-12-13 05:00:05,985 [    INFO] [15/87] sub-115/sub-115_ses-LE115-13_ecephys.nwb: 2 issues
+2026-12-13 05:00:06,131 [    INFO] [16/87] sub-115/sub-115_ses-LE115-08_ecephys.nwb: 3 issues
+2026-12-13 05:00:06,545 [    INFO] [17/87] sub-115/sub-115_ses-LE115-03_ecephys.nwb: 2 issues
+2026-12-13 05:00:07,214 [    INFO] [18/87] sub-115/sub-115_ses-LE115-07_ecephys.nwb: 2 issues
+2026-12-13 05:00:07,217 [    INFO] [19/87] sub-115/sub-115_ses-LE115-06_ecephys.nwb: 2 issues
+2026-12-13 05:00:07,477 [    INFO] [20/87] sub-115/sub-115_ses-LE115-12_ecephys.nwb: 2 issues
+2026-12-13 05:00:08,079 [    INFO] [21/87] sub-115/sub-115_ses-LE115-04_ecephys.nwb: 2 issues
+2026-12-13 05:00:08,331 [    INFO] [22/87] sub-115/sub-115_ses-LE115-05_ecephys.nwb: 5 issues
+2026-12-13 05:00:08,466 [    INFO] [23/87] sub-115/sub-115_ses-LE115-11_ecephys.nwb: 2 issues
+2026-12-13 05:00:08,767 [    INFO] [24/87] sub-115/sub-115_ses-LE115-09_ecephys.nwb: 2 issues
+2026-12-13 05:00:08,810 [    INFO] [25/87] sub-115/sub-115_ses-LE115-02_ecephys.nwb: 2 issues
+2026-12-13 05:00:09,623 [    INFO] [26/87] sub-115/sub-115_ses-LE115-01_ecephys.nwb: 3 issues
+2026-12-13 05:00:09,644 [    INFO] [27/87] sub-115/sub-115_ses-LE115-14_ecephys.nwb: 1 issue
+2026-12-13 05:00:10,033 [    INFO] [28/87] sub-091/sub-091_ses-LE091-06_ecephys.nwb: 2 issues
+2026-12-13 05:00:10,414 [    INFO] [29/87] sub-091/sub-091_ses-LE091-09_ecephys.nwb: 2 issues
+2026-12-13 05:00:10,732 [    INFO] [30/87] sub-091/sub-091_ses-LE091-02_ecephys.nwb: 2 issues
+2026-12-13 05:00:10,919 [    INFO] [31/87] sub-091/sub-091_ses-LE091-05_ecephys.nwb: 2 issues
+2026-12-13 05:00:11,359 [    INFO] [32/87] sub-091/sub-091_ses-LE091-07_ecephys.nwb: 2 issues
+2026-12-13 05:00:11,439 [    INFO] [33/87] sub-091/sub-091_ses-LE091-01_ecephys.nwb: 2 issues
+2026-12-13 05:00:11,980 [    INFO] [34/87] sub-091/sub-091_ses-LE091-04_ecephys.nwb: 2 issues
+2026-12-13 05:00:12,173 [    INFO] [35/87] sub-091/sub-091_ses-LE091-08_ecephys.nwb: 2 issues
+2026-12-13 05:00:12,625 [    INFO] [36/87] sub-091/sub-091_ses-LE091-10_ecephys.nwb: 2 issues
+2026-12-13 05:00:12,658 [    INFO] [37/87] sub-091/sub-091_ses-LE091-03_ecephys.nwb: 3 issues
+2026-12-13 05:00:13,073 [    INFO] [38/87] sub-108/sub-108_ses-LE108-13_ecephys.nwb: 2 issues
+2026-12-13 05:00:13,312 [    INFO] [39/87] sub-108/sub-108_ses-LE108-10_ecephys.nwb: 3 issues
+2026-12-13 05:00:13,846 [    INFO] [40/87] sub-108/sub-108_ses-LE108-04_ecephys.nwb: 2 issues
+2026-12-13 05:00:13,949 [    INFO] [41/87] sub-108/sub-108_ses-LE108-12_ecephys.nwb: 2 issues
+2026-12-13 05:00:14,331 [    INFO] [42/87] sub-108/sub-108_ses-LE108-01_ecephys.nwb: 3 issues
+2026-12-13 05:00:14,607 [    INFO] [43/87] sub-108/sub-108_ses-LE108-07_ecephys.nwb: 4 issues
+2026-12-13 05:00:15,136 [    INFO] [44/87] sub-108/sub-108_ses-LE108-05_ecephys.nwb: 2 issues
+2026-12-13 05:00:15,151 [    INFO] [45/87] sub-108/sub-108_ses-LE108-08_ecephys.nwb: 2 issues
+2026-12-13 05:00:15,498 [    INFO] [46/87] sub-108/sub-108_ses-LE108-09_ecephys.nwb: 4 issues
+2026-12-13 05:00:15,644 [    INFO] [47/87] sub-108/sub-108_ses-LE108-02_ecephys.nwb: 3 issues
+2026-12-13 05:00:16,131 [    INFO] [48/87] sub-108/sub-108_ses-LE108-11_ecephys.nwb: 2 issues
+2026-12-13 05:00:16,290 [    INFO] [49/87] sub-108/sub-108_ses-LE108-03_ecephys.nwb: 3 issues
+2026-12-13 05:00:16,613 [    INFO] [50/87] sub-108/sub-108_ses-LE108-06_ecephys.nwb: 2 issues
+2026-12-13 05:00:17,117 [    INFO] [51/87] sub-116/sub-116_ses-LE116-13_ecephys.nwb: 2 issues
+2026-12-13 05:00:17,503 [    INFO] [52/87] sub-116/sub-116_ses-LE116-03_ecephys.nwb: 2 issues
+2026-12-13 05:00:17,719 [    INFO] [53/87] sub-116/sub-116_ses-LE116-08_ecephys.nwb: 3 issues
+2026-12-13 05:00:17,934 [    INFO] [54/87] sub-116/sub-116_ses-LE116-01_ecephys.nwb: 2 issues
+2026-12-13 05:00:18,172 [    INFO] [55/87] sub-116/sub-116_ses-LE116-07_ecephys.nwb: 2 issues
+2026-12-13 05:00:18,449 [    INFO] [56/87] sub-116/sub-116_ses-LE116-02_ecephys.nwb: 2 issues
+2026-12-13 05:00:18,889 [    INFO] [57/87] sub-116/sub-116_ses-LE116-06_ecephys.nwb: 2 issues
+2026-12-13 05:00:18,934 [    INFO] [58/87] sub-116/sub-116_ses-LE116-05_ecephys.nwb: 3 issues
+2026-12-13 05:00:19,550 [    INFO] [59/87] sub-116/sub-116_ses-LE116-12_ecephys.nwb: 2 issues
+2026-12-13 05:00:20,002 [    INFO] [60/87] sub-116/sub-116_ses-LE116-10_ecephys.nwb: 4 issues
+2026-12-13 05:00:20,201 [    INFO] [61/87] sub-116/sub-116_ses-LE116-09_ecephys.nwb: 2 issues
+2026-12-13 05:00:20,266 [    INFO] [62/87] sub-116/sub-116_ses-LE116-04_ecephys.nwb: 2 issues
+2026-12-13 05:00:20,685 [    INFO] [63/87] sub-116/sub-116_ses-LE116-11_ecephys.nwb: 2 issues
+2026-12-13 05:00:21,001 [    INFO] [64/87] sub-114/sub-114_ses-LE114-06_ecephys.nwb: 2 issues
+2026-12-13 05:00:21,333 [    INFO] [65/87] sub-114/sub-114_ses-LE114-01_ecephys.nwb: 2 issues
+2026-12-13 05:00:21,653 [    INFO] [66/87] sub-114/sub-114_ses-LE114-08_ecephys.nwb: 3 issues
+2026-12-13 05:00:22,286 [    INFO] [67/87] sub-114/sub-114_ses-LE114-02_ecephys.nwb: 4 issues
+2026-12-13 05:00:22,723 [    INFO] [68/87] sub-114/sub-114_ses-LE114-09_ecephys.nwb: 2 issues
+2026-12-13 05:00:23,087 [    INFO] [69/87] sub-114/sub-114_ses-LE114-11_ecephys.nwb: 3 issues
+2026-12-13 05:00:23,162 [    INFO] [70/87] sub-114/sub-114_ses-LE114-04_ecephys.nwb: 3 issues
+2026-12-13 05:00:23,439 [    INFO] [71/87] sub-114/sub-114_ses-LE114-07_ecephys.nwb: 3 issues
+2026-12-13 05:00:23,532 [    INFO] [72/87] sub-114/sub-114_ses-LE114-10_ecephys.nwb: 3 issues
+2026-12-13 05:00:24,031 [    INFO] [73/87] sub-114/sub-114_ses-LE114-05_ecephys.nwb: 4 issues
+2026-12-13 05:00:24,517 [    INFO] [74/87] sub-114/sub-114_ses-LE114-12_ecephys.nwb: 4 issues
+2026-12-13 05:00:24,634 [    INFO] [75/87] sub-114/sub-114_ses-LE114-13_ecephys.nwb: 3 issues
+2026-12-13 05:00:25,122 [    INFO] [76/87] sub-114/sub-114_ses-LE114-03_ecephys.nwb: 3 issues
+2026-12-13 05:00:25,564 [    INFO] [77/87] sub-101/sub-101_ses-LE101-05_ecephys.nwb: 4 issues
+2026-12-13 05:00:25,764 [    INFO] [78/87] sub-101/sub-101_ses-LE101-07_ecephys.nwb: 4 issues
+2026-12-13 05:00:26,048 [    INFO] [79/87] sub-101/sub-101_ses-LE101-06_ecephys.nwb: 3 issues
+2026-12-13 05:00:26,249 [    INFO] [80/87] sub-101/sub-101_ses-LE101-01_ecephys.nwb: 4 issues
+2026-12-13 05:00:26,403 [    INFO] [81/87] sub-101/sub-101_ses-LE101-11_ecephys.nwb: 3 issues
+2026-12-13 05:00:26,903 [    INFO] [82/87] sub-101/sub-101_ses-LE101-09_ecephys.nwb: 3 issues
+2026-12-13 05:00:27,015 [    INFO] [83/87] sub-101/sub-101_ses-LE101-10_ecephys.nwb: 4 issues
+2026-12-13 05:00:27,167 [    INFO] [84/87] sub-101/sub-101_ses-LE101-04_ecephys.nwb: 4 issues
+2026-12-13 05:00:27,492 [    INFO] [85/87] sub-101/sub-101_ses-LE101-02_ecephys.nwb: 4 issues
+2026-12-13 05:00:27,744 [    INFO] [86/87] sub-101/sub-101_ses-LE101-08_ecephys.nwb: 4 issues
+2026-12-13 05:00:27,796 [    INFO] [87/87] sub-101/sub-101_ses-LE101-03_ecephys.nwb: 4 issues
+2026-12-13 05:00:29,208 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 326
+By severity:
+  ERROR: 87
+  WARNING: 152
+  INFO: 87
+By validator:
+  nwbinspector: 239
+  dandi: 87
+By standard:
+  N/A: 239
+  DANDI-LAYOUT: 87
+2026-12-13 05:00:29,208 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.59.49Z-3869.log
+2026-12-13 05:00:29,999 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-05.00.29Z-24159.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
