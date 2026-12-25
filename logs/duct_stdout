@@ -1,0 +1,127 @@
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.3.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 001642 from its S3 manifest ===
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-08_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-091/sub-091_ses-LE091-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-08_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-092/sub-092_ses-LE092-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-08_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-101/sub-101_ses-LE101-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-08_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-08_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-108/sub-108_ses-LE108-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-114/sub-114_ses-LE114-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-08_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-12_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-14_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-02_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-03_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-01_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-115/sub-115_ses-LE115-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-04_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-05_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-06_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-09_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-07_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-08_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-13_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4/sourcedata/001642/sub-116/sub-116_ses-LE116-12_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 87)
+Registered 87 of 87 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 001642 (--missing-file-content=stream, -J 8) ===
+dandi validate exited with 1
+=== Summarizing results ===
+=== Writing results ===
+run(ok): /home/runner/work/001642/001642/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.3.0b3.1.1v0.18.4 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation.jsonl.gz (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/001642/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 4)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
